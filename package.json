@@ -8,8 +8,8 @@
     "colors": "0.6.x",
     "nodemiral": "^1.0.1",
     "rimraf": "2.x.x",
-    "underscore": "1.7.0",
-    "uuid": "1.4.x",
+    "underscore": "1.13.8",
+    "uuid": "14.0.x",
     "archiver": "0.14.x"
   },
   "bin": {
